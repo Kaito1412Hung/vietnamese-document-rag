@@ -1,0 +1,39 @@
+# RAG NLP Project - Requirements
+# Install: pip install -r requirements.txt
+# Requires Python 3.10 - 3.12
+# Note: langchain pinned to <0.3.14 for Python 3.12 compatibility
+#       (newer versions require Python 3.13+ due to langchain-protocol)
+
+# Web UI
+streamlit>=1.32.0
+
+# LangChain Framework (pinned for Python 3.12 compatibility)
+langchain==0.3.13
+langchain-core==0.3.29
+langchain-community==0.3.13
+langchain-text-splitters==0.3.5
+langchain-huggingface==0.1.2
+langchain-chroma==0.1.4
+
+# Vector Store
+chromadb>=0.5.0
+
+# Embedding Model
+sentence-transformers>=2.7.0
+
+# PDF Loader
+pypdf>=4.0.0
+pdfplumber>=0.10.0
+
+# Ollama Python Client
+ollama>=0.2.0
+
+# Environment Variables
+python-dotenv>=1.0.0
+
+# Deep Learning backend
+torch>=2.0.0
+transformers>=4.40.0
+huggingface-hub>=0.23.0
+numpy>=1.24.0
+tf-keras>=2.16.0

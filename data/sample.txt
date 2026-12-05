@@ -1,0 +1,17 @@
+Trí Tuệ Nhân Tạo và Xử Lý Ngôn Ngữ Tự Nhiên (NLP)
+
+Trí tuệ nhân tạo (AI - Artificial Intelligence) là lĩnh vực khoa học máy tính tập trung vào việc xây dựng các hệ thống có khả năng thực hiện các tác vụ đòi hỏi trí tuệ của con người. Trong những thập kỷ gần đây, AI đã đạt được những bước tiến vượt bậc, đặc biệt trong lĩnh vực Xử lý Ngôn ngữ Tự nhiên (NLP - Natural Language Processing).
+
+Xử lý Ngôn ngữ Tự nhiên là một nhánh của AI chuyên nghiên cứu cách máy tính có thể hiểu, phân tích và tạo ra ngôn ngữ con người. NLP kết hợp kiến thức từ ngôn ngữ học, khoa học máy tính và học máy để giải quyết các bài toán liên quan đến văn bản và giọng nói.
+
+Các ứng dụng phổ biến của NLP bao gồm: phân tích cảm xúc (sentiment analysis), dịch máy (machine translation), tóm tắt văn bản (text summarization), nhận dạng thực thể có tên (named entity recognition), phân loại văn bản (text classification) và hỏi đáp tự động (question answering).
+
+Mô hình ngôn ngữ lớn (Large Language Models - LLM) là bước đột phá quan trọng nhất trong NLP thời gian gần đây. Các mô hình như GPT, BERT, LLaMA được huấn luyện trên hàng tỷ từ văn bản và có khả năng hiểu ngữ cảnh phức tạp. Kiến trúc Transformer, được giới thiệu năm 2017 trong bài báo "Attention Is All You Need", là nền tảng cho hầu hết các LLM hiện đại.
+
+RAG (Retrieval-Augmented Generation) là kỹ thuật kết hợp khả năng tìm kiếm thông tin (retrieval) với khả năng sinh văn bản (generation) của LLM. Thay vì chỉ dựa vào kiến thức được huấn luyện trước, RAG cho phép mô hình tra cứu thông tin từ cơ sở dữ liệu bên ngoài trước khi trả lời. Điều này giúp hệ thống luôn cập nhật với thông tin mới và giảm thiểu hiện tượng "hallucination" (bịa đặt thông tin).
+
+Vector Database (cơ sở dữ liệu vector) đóng vai trò quan trọng trong hệ thống RAG. Mỗi đoạn văn bản được chuyển đổi thành một vector số học thông qua quá trình embedding. ChromaDB, Pinecone, Weaviate là những vector database phổ biến cho phép tìm kiếm ngữ nghĩa (semantic search) - tìm kiếm dựa trên ý nghĩa thay vì từ khóa cụ thể.
+
+Embedding là quá trình biến đổi văn bản thành các vector số học trong không gian nhiều chiều. Các mô hình như sentence-transformers (all-MiniLM-L6-v2) được thiết kế đặc biệt để tạo ra các embeddings chất lượng cao, trong đó các câu có nghĩa tương đồng sẽ có vector gần nhau trong không gian embedding.
+
+Tương lai của NLP và AI đang hướng đến các mô hình đa phương thức (multimodal) có khả năng xử lý đồng thời văn bản, hình ảnh và âm thanh. Các hệ thống AI ngày càng trở nên thông minh hơn, có khả năng suy luận logic, giải quyết vấn đề phức tạp và thậm chí sáng tạo nội dung mới. Việc ứng dụng AI có trách nhiệm, đảm bảo tính minh bạch và công bằng là những thách thức quan trọng mà cộng đồng nghiên cứu đang nỗ lực giải quyết.
