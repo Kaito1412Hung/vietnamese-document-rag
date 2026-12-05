@@ -1,10 +1,19 @@
 # Vietnamese Document Q&A with RAG
 
+![Python](https://img.shields.io/badge/Python-3.10–3.12-3776AB?logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-UI-FF4B4B?logo=streamlit&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-0.3-1C3C3C?logo=langchain&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-vector%20store-FF6F00)
+![Ollama](https://img.shields.io/badge/Ollama-Gemma%204-000000?logo=ollama&logoColor=white)
+![Runs locally](https://img.shields.io/badge/runs-100%25%20local-2E7D32)
+
+> **Hỏi đáp tài liệu tiếng Việt bằng RAG, chạy hoàn toàn trên máy.** Tải lên PDF hoặc TXT, đặt câu hỏi bằng tiếng Việt, xem từng đoạn văn mà câu trả lời dựa vào, và cập nhật tài liệu ngay khi app đang chạy.
+
 A local Vietnamese document assistant built for an NLP course. Upload PDF or TXT files, ask questions in Vietnamese, and inspect the passages retrieved for each answer. Update a document under the same ID to make the new version available to subsequent queries without restarting the app or retraining the model.
 
-**Python 3.12 · Streamlit · LangChain · ChromaDB · Sentence Transformers · Ollama**
+No API keys and no cloud calls: embeddings, the vector index, and the language model all run on your machine.
 
-[Quick start](#quick-start) · [Try the demo](#try-the-demo) · [Architecture](#architecture) · [Current scope](#current-scope)
+[Quick start](#quick-start) · [Try the demo](#try-the-demo) · [Architecture](#architecture) · [Configuration](#configuration) · [Troubleshooting](#troubleshooting) · [Current scope](#current-scope)
 
 ## What the app does
 
@@ -16,9 +25,16 @@ A local Vietnamese document assistant built for an NLP course. Upload PDF or TXT
 
 ## Quick start
 
-Use Python 3.12 and a current Ollama installation. The first setup needs internet access for Python packages and model downloads, plus disk space for the Python environment and the multi-gigabyte Gemma model. [Ollama installation guide](https://docs.ollama.com/quickstart) · [Gemma 4 E4B model](https://ollama.com/library/gemma4:e4b)
+Use Python 3.12 (3.10 and 3.11 also work; LangChain is pinned to the 0.3 line for compatibility) and a current Ollama installation. The first setup needs internet access for Python packages and model downloads, plus disk space for the Python environment and the multi-gigabyte Gemma model. [Ollama installation guide](https://docs.ollama.com/quickstart) · [Gemma 4 E4B model](https://ollama.com/library/gemma4:e4b)
 
-### 1. Start Ollama and download the model
+### 1. Get the code
+
+```sh
+git clone https://github.com/Kaito1412Hung/vietnamese-document-rag.git
+cd vietnamese-document-rag
+```
+
+### 2. Start Ollama and download the model
 
 On Windows, the Ollama desktop app normally starts the local server in the background. If the server is stopped, run `ollama serve` in a separate terminal and leave it open. [Ollama on Windows](https://docs.ollama.com/windows) · [Ollama CLI reference](https://docs.ollama.com/cli)
 
@@ -29,7 +45,7 @@ ollama ls
 
 Check that `gemma4:e4b` appears in the list. The app connects to Ollama at `http://localhost:11434`.
 
-### 2. Install dependencies and launch Streamlit
+### 3. Install dependencies and launch Streamlit
 
 Run these commands from the project directory, where `app.py` and `requirements.txt` are located.
 
@@ -130,11 +146,14 @@ rag_nlp_project/
 ├── document_manager.py  # Text extraction, chunking, and document management
 ├── rag_engine.py        # Embeddings, query routing, retrieval, and Ollama requests
 ├── requirements.txt     # Python dependencies
-├── .env.example         # Configuration reference
+├── .env.example         # Configuration reference (not loaded at runtime)
+├── rag_project_guide.docx  # Project write-up for the course
 ├── data/
 │   └── sample.txt       # Vietnamese demo document
-└── chroma_db/           # Local index created and reused by the app
+└── chroma_db/           # Local index, created on first run (not tracked in git)
 ```
+
+A fresh clone starts with an empty index. Upload `data/sample.txt` (or your own files) from the sidebar to build it.
 
 ## Troubleshooting
 
