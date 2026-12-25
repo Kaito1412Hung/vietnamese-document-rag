@@ -79,6 +79,7 @@ Mở [app Streamlit trên máy](http://localhost:8501). Lần đầu sử dụng
 | --- | --- |
 | `RAG hoạt động như thế nào?` | Đoạn mô tả việc truy xuất thông tin bên ngoài trước khi sinh câu trả lời. |
 | `Cơ sở dữ liệu vector được dùng để làm gì trong RAG?` | Đoạn nói về việc biểu diễn văn bản thành vector để tìm kiếm ngữ nghĩa. |
+| `Kể tên ba ứng dụng phổ biến của NLP.` | Ba ứng dụng trong đoạn “Các ứng dụng phổ biến của NLP”, chẳng hạn như phân tích cảm xúc, dịch máy và tóm tắt văn bản. |
 | `Thủ đô của Iceland là gì?` | Tài liệu mẫu không có thông tin này. Khi kho chỉ có tài liệu mẫu, câu trả lời mong đợi là `Thông tin này không có trong tài liệu.` |
 
 ### Thử cập nhật tài liệu trực tiếp
